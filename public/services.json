@@ -1,0 +1,74 @@
+[
+    {
+        "serviceId": 1,
+        "serviceName": "Winter Coat Fitting for Dogs",
+        "providerName": "PawCare Studio",
+        "providerEmail": "info@pawcare.com",
+        "price": 25,
+        "rating": 4.9,
+        "slotsAvailable": 4,
+        "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+        "image": "https://images.unsplash.com/photo-1548681528-6a5c45b66b42?q=80&w=600&auto=format&fit=crop",
+        "category": "Clothing"
+    },
+    {
+        "serviceId": 2,
+        "serviceName": "Winter Grooming & Paw Treatment",
+        "providerName": "CozyPets Grooming",
+        "providerEmail": "hello@cozypets.com",
+        "price": 30,
+        "rating": 4.8,
+        "slotsAvailable": 3,
+        "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+        "image": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?q=80&w=600&auto=format&fit=crop",
+        "category": "Grooming"
+    },
+    {
+        "serviceId": 3,
+        "serviceName": "Heated Bed Consultation",
+        "providerName": "WarmSleep Experts",
+        "providerEmail": "sleep@warmsleep.com",
+        "price": 45,
+        "rating": 4.7,
+        "slotsAvailable": 10,
+        "description": "Find the perfect regulated heated bed for your pet's size and breed.",
+        "image": "https://images.unsplash.com/photo-1415369629372-26f2fe60c467?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "category": "Equipment"
+    },
+    {
+        "serviceId": 4,
+        "serviceName": "Emergency Hypothermia Check",
+        "providerName": "VetGuard Clinic",
+        "providerEmail": "emergency@vetguard.com",
+        "price": 60,
+        "rating": 5.0,
+        "slotsAvailable": 2,
+        "description": "Quick health checkup to ensure your pet is handling the drop in temperature safely.",
+        "image": "http://plus.unsplash.com/premium_photo-1663040477032-0cb4ee5402bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "category": "Medical"
+    },
+    {
+        "serviceId": 5,
+        "serviceName": "Paw Protection Boots Fitting",
+        "providerName": "StepSafe Pets",
+        "providerEmail": "fit@stepsafe.com",
+        "price": 20,
+        "rating": 4.6,
+        "slotsAvailable": 15,
+        "description": "Protect those paws from ice, salt, and cold pavement with custom-fitted booties.",
+        "image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=600&auto=format&fit=crop",
+        "category": "Clothing"
+    },
+    {
+        "serviceId": 6,
+        "serviceName": "Indoor Winter Exercise Class",
+        "providerName": "ActivePaws Gym",
+        "providerEmail": "gym@activepaws.com",
+        "price": 15,
+        "rating": 4.8,
+        "slotsAvailable": 8,
+        "description": "Keep your pet active indoors when it's too cold to play outside.",
+        "image": "https://images.unsplash.com/photo-1535930749574-1399327ce78f?q=80&w=600&auto=format&fit=crop",
+        "category": "Training"
+    }
+]
